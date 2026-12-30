@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第13章：ICON 與表單</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    /* 想換背景照片：把漸層改成 url("你的圖片.jpg") center/cover */
+    .hero { background: linear-gradient(160deg, #174a5b, #e8833a); }
+    .panel { background: #bfe3ea; }
+  </style>
+</head>
+<body>
+
+  <!-- 一、加入 ICON -->
+  <header class="text-center py-4">
+    <h1 class="display-3">Heading <i class="bi bi-balloon-heart-fill text-danger"></i></h1>
+    <h1 class="display-3">Threads<i class="bi bi-threads" style="font-size: 3rem; color: palevioletred;"></i></h1>
+    <h1 class="display-3">Coffee <i class="bi bi-cup-hot-fill" style="color: #8b5a2b;"></i></h1>
+  </header>
+
+  <!-- 二、加入表單類別 -->
+  <main class="container-fluid">
+    <div class="row">
+      <div class="col-lg-7 hero text-white text-center p-5">
+        <h2 class="display-5 fw-bold">Orange Bird Street Market</h2>
+        <p>如果註冊，即表示你同意服務條款和隱私政策，包括 Cookie 使用政策</p>
+      </div>
+
+      <div class="col-lg-5 panel p-3">
+        <form>
+          <!-- 浮動標籤 -->
+          <div class="form-floating mb-3">
+            <input type="text" class="form-control" id="name" placeholder="姓名" value="王小桃">
+            <label for="name">姓名</label>
+          </div>
+
+          <!-- 輸入群組 -->
+          <div class="input-group mb-3">
+            <input type="text" class="form-control" placeholder="電子郵件" aria-label="電子郵件">
+            <span class="input-group-text">@example.com</span>
+          </div>
+
+          <input type="date" class="form-control mb-3" aria-label="生日">
+
+          <!-- 禁用狀態 -->
+          <input type="password" class="form-control mb-3" placeholder="密碼" aria-label="密碼" disabled>
+
+          <textarea class="form-control mb-3" rows="3" placeholder="其他" aria-label="其他"></textarea>
+
+          <!-- select 下拉式選單 -->
+          <label for="food" class="form-label">選擇你喜歡的食物</label>
+          <select class="form-select mb-3" id="food">
+            <option selected>苦瓜</option>
+            <option>牛肉麵</option>
+            <option>珍珠奶茶</option>
+          </select>
+
+          <!-- radio 選項鈕 -->
+          <p class="mb-1">你愛我嗎？</p>
+          <div class="mb-3">
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="love" id="love1" checked>
+              <label class="form-check-label" for="love1">我愛你</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="love" id="love2">
+              <label class="form-check-label" for="love2">我不愛你</label>
+            </div>
+          </div>
+
+          <!-- checkbox 核取方塊 -->
+          <p class="mb-1">你喜歡什麼顏色呢？</p>
+          <div class="mb-3">
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="checkbox" id="c1" checked>
+              <label class="form-check-label" for="c1">黑色</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="checkbox" id="c2">
+              <label class="form-check-label" for="c2">紅色</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="checkbox" id="c3">
+              <label class="form-check-label" for="c3">綠色</label>
+            </div>
+          </div>
+
+          <!-- switch 切換開關 -->
+          <p class="mb-1">你喜歡什麼顏色呢？</p>
+          <div class="mb-3">
+            <div class="form-check form-switch form-check-inline">
+              <input class="form-check-input" type="checkbox" role="switch" id="s1" checked>
+              <label class="form-check-label" for="s1">黑色</label>
+            </div>
+            <div class="form-check form-switch form-check-inline">
+              <input class="form-check-input" type="checkbox" role="switch" id="s2">
+              <label class="form-check-label" for="s2">紅色</label>
+            </div>
+            <div class="form-check form-switch form-check-inline">
+              <input class="form-check-input" type="checkbox" role="switch" id="s3">
+              <label class="form-check-label" for="s3">綠色</label>
+            </div>
+          </div>
+
+          <!-- range 滑桿 -->
+          <label for="progress" class="form-label">目前進度</label>
+          <input type="range" class="form-range" id="progress" min="0" max="100" value="50">
+
+          <button type="button" class="btn btn-primary w-100 mt-2">
+            <i class="bi bi-send-fill"></i> 送出
+          </button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
